@@ -1,0 +1,21 @@
+<form [formGroup]="fb" (submit)="enviarForm()">
+    <div>
+        <label for="">Id</label>
+        <input type="text" formControlName="id">
+    </div>
+    <div>
+        <label for="">Nombre</label>
+        <input type="text" formControlName="nombre">
+    </div>
+    <div>
+        <label for="">Precio</label>
+        <input type="text" formControlName="precio">
+    </div>
+    <div>
+        <label for="">Stock</label>
+        <input type="text" formControlName="stock">
+    </div>
+    <div>
+        <button>Guardar</button>
+    </div>
+</form>

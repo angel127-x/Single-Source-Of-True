@@ -1,0 +1,11 @@
+<h2>lista de productos</h2>
+<section>
+    @for (item of listaProducto(); track $index) {
+        <article>
+            <p><span>id:</span> {{item.id}}</p>
+            <p><span>Nombre:</span> {{item.nombre}}</p>
+            <p><span>Precio:</span> {{item.precio}}</p>
+            <p><span>Stock:</span> {{item.stock}}</p>       
+        </article>
+    }
+</section>
